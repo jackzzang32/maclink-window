@@ -1,4 +1,22 @@
-# MacLink Windows 1.4.4-win.3
+# MacLink Connector 1.4.4-win.4
+
+Windows 10/11 x64 · [fivebellhyun / MacLink](https://github.com/fivebellhyun/MacLink) 기반 비공식 비상업용 시험판입니다. 이번 버전은 등록 창이 있는 Windows 커넥터입니다.
+
+[**설치 파일과 전체 소스 ZIP 받기**](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Codex-Repaired-win4.zip) · [설치 EXE만 받기](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Setup-win4.exe)
+
+1. 일반 사용자로 Python 3.12 x64가 설치된 PC에서 기존 커넥터를 종료합니다. ZIP을 모두 풀고 **MacLink-Setup.exe**를 실행하세요.
+2. 설치 후 **예**를 눌러 프로그램을 열고, 처음이거나 인증이 거절된 PC는 **등록 시작**을 누릅니다. 본인 Google 계정으로 로그인하고 PC에 표시된 6자리 확인 코드를 웹에 입력한 뒤 **이 Mac 연결**을 누르세요.
+3. 필요한 제어와 소리를 선택하세요. 자동 연결을 원하면 **Windows 로그인 후 선택한 권한으로 자동 연결**을 체크해 승인합니다. **연결 시작**을 누르고 온라인 표시를 확인하세요.
+
+이 설치본은 기존 GUI 버전의 등록 경로를 유지합니다. 이전 명령줄 시험판과는 설정 위치가 다릅니다. 다른 버전이 동시에 실행되지 않게 해 주세요. Windows 설치 파일은 Linux에서 교차 빌드했으며 서명되지 않았습니다. 실제 Windows와 Google 로그인은 검증 전입니다.
+
+[한국어 설치·제거 안내](win4/README.md) · [수정 내용 및 시험 결과](win4/docs/REPORT.ko.md) · [SHA-256](SHA256SUMS.txt) · [라이선스](LICENSE.md)
+
+![MacLink 등록 창의 Linux Tk 미리보기](win4/docs/registration-preview.png)
+
+---
+
+## 이전 실험판 1.4.4-win.3
 
 Windows 10/11 x64용 비공식 시험판입니다. [fivebellhyun / MacLink](https://github.com/fivebellhyun/MacLink)를 기반으로 만들었습니다. 비상업용으로만 사용하세요.
 
