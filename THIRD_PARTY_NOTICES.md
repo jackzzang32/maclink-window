@@ -1,17 +1,17 @@
 # Third-party notices / 외부 구성 요소 고지
 
 MacLink's original project code, documentation and assets are provided by
-fivebellhyun under the [MacLink NonCommercial Attribution License](LICENSE).
+fivebellhyun under the [MacLink NonCommercial Attribution License](LICENSE.md).
 That license applies only to material its licensor has the right to license.
 It does not replace, remove, or narrow licenses granted by third parties.
 
-MacLink의 원본 프로젝트 코드·문서·자산에는 [MacLink 비상업적 이용 및 출처 표시 라이선스](LICENSE.ko.md)가 적용됩니다. 이 조건은 해당 권리자가 이용을 허락할 수 있는 부분에만 적용되며, 외부 구성 요소의 라이선스를 대체·삭제·축소하지 않습니다.
+MacLink의 원본 프로젝트 코드·문서·자산에는 [MacLink 비상업적 이용 및 출처 표시 라이선스](LICENSE.md)가 적용됩니다. 이 조건은 해당 권리자가 이용을 허락할 수 있는 부분에만 적용되며, 외부 구성 요소의 라이선스를 대체·삭제·축소하지 않습니다.
 
 ## Notices shipped in this repository
 
 | Material | Copyright / origin | License and retained notice |
 | --- | --- | --- |
-| `vendor/shadcn-tailwind-4.13.0.css` | shadcn | MIT; [original notice](vendor/shadcn-tailwind-4.13.0.LICENSE.md) |
+| `vendor/shadcn-tailwind-4.13.0.css` | shadcn | MIT; [original notice](https://github.com/fivebellhyun/MacLink/blob/ae609f0b4da34cb4dbbdd3df361e923fbc0ec5ec/MackLink_Web/vendor/shadcn-tailwind-4.13.0.LICENSE.md) |
 
 The notice file is retained unchanged. Retain it when redistributing the
 corresponding material. The custom MacLink license does not revoke its
@@ -19,9 +19,9 @@ separately granted permissions.
 
 ## Installed dependencies
 
-JavaScript packages declared in [package.json](package.json) and resolved in
-[pnpm-lock.yaml](pnpm-lock.yaml), and Python packages declared in
-[connector/requirements.txt](connector/requirements.txt), are separate works.
+JavaScript packages declared in [package.json](https://github.com/fivebellhyun/MacLink/blob/ae609f0b4da34cb4dbbdd3df361e923fbc0ec5ec/MackLink_Web/package.json) and resolved in
+[pnpm-lock.yaml](https://github.com/fivebellhyun/MacLink/blob/ae609f0b4da34cb4dbbdd3df361e923fbc0ec5ec/MackLink_Web/pnpm-lock.yaml), and Python packages declared in
+[connector/requirements.txt](https://github.com/fivebellhyun/MacLink/blob/ae609f0b4da34cb4dbbdd3df361e923fbc0ec5ec/MackLink_Web/connector/requirements.txt), are separate works.
 Their respective upstream licenses, notices, and distribution requirements
 continue to apply. A project-level license is not a substitute for them.
 
@@ -65,4 +65,4 @@ DMG 설치 흐름의 참고 자료이며 해당 저장소의 코드를 복사하
 
 ## Additional Windows port dependencies
 
-The installer downloads wheels at installation time as pinned in MacLink_Connector/windows.lock. The package metadata and license files are retained under the virtual environment's Lib/site-packages. In particular this port uses DXcam (MIT, https://github.com/ra1nty/DXcam), NumPy (BSD), comtypes (MIT), PyAudioWPatch (https://github.com/s0d3s/PyAudioWPatch), pystray (LGPL-3.0, https://github.com/moses-palmer/pystray) and psutil (BSD). The native bootstrap is compiled with Zig 0.13.0 and the MinGW-w64 toolchain. Build sources are under scripts/.
+The installer downloads wheels at installation time as pinned in MacLink_Connector/windows.lock. The package metadata and license files are retained under the virtual environment's Lib/site-packages. In particular this port uses DXcam (MIT, https://github.com/ra1nty/DXcam), NumPy (BSD), comtypes (MIT), SoundCard (BSD, https://github.com/bastibe/SoundCard), pystray (LGPL-3.0, https://github.com/moses-palmer/pystray) and psutil (BSD). The native bootstrap is compiled with Zig 0.13.0 and the MinGW-w64 toolchain. Build sources are under scripts/.

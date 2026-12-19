@@ -29,6 +29,6 @@ Windows 10/11 x64 비공식 시험판입니다. 원작은 [fivebellhyun / MacLin
 
 ## 개발 자료
 
-- [코드 변경 내역과 시험 보고서](docs/REPORT.ko.md)와 [라이선스](LICENSE.md)를 참고하세요. 루트의 CHECKS.txt 및 날짜가 적힌 이전 문서는 첨부 당시 기록입니다.
+- [코드 변경 내역과 시험 보고서](docs/REPORT.ko.md)와 [라이선스](../LICENSE.md)를 참고하세요. ZIP 안의 Source 폴더에 있는 CHECKS.txt 및 날짜가 적힌 이전 문서는 첨부 당시 기록입니다.
 - **Build-Windows.cmd**는 Python 3.12 x64와 Zig 0.13.0으로 `build\MacLink-Setup.exe`를 만듭니다. 이 파일은 현재 사용자용 설치 프로그램입니다. 기존 PyInstaller 빌드 경로인 `MacLink_Connector\Install-Windows.bat`는 별도 앱 폴더를 만듭니다. Windows에서 빌드한 뒤 `dist\MacLinkConnector` 폴더 전체를 유지하고 그 안의 **MacLinkConnector.exe**를 실행합니다.
 - 원작의 macOS 전용 소스와 스크립트는 macOS 폴더에 보존했습니다. macOS 13 이상에서 Python 3.12와 Xcode 명령행 도구를 설치한 뒤 `bash Build-macOS.sh`를 실행합니다. 결과는 macOS/dist에 생성됩니다. Windows 설치에 이 단계는 필요하지 않습니다.
