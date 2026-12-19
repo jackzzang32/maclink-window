@@ -1,4 +1,22 @@
-# MacLink Windows 1.4.4-win.2
+# MacLink Windows 1.4.4-win.3
+
+Windows 10/11 x64용 비공식 시험판입니다. [fivebellhyun / MacLink](https://github.com/fivebellhyun/MacLink)를 기반으로 만들었습니다. 비상업용으로만 사용하세요.
+
+[**Windows ZIP 받기**](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Windows-win3.zip) · [설치 및 제거](INSTALL-win3.ko.md) · [수정 사항과 시험 결과](docs/WIN3.ko.md) · [SHA-256](SHA256SUMS.txt)
+
+1. Python 3.12 x64와 Python Launcher를 설치하고 기존 커넥터를 종료하세요.
+2. ZIP을 계속 보관할 새 폴더에 모두 풀어 주세요. 새 등록이나 인증 거절 시 **Register-Windows.cmd**를 실행하세요. 정상 등록된 PC는 **Start-Windows.cmd**로 실행하세요.
+3. 등록할 때 Google 계정과 PC 이름을 확인하고 창에 나온 6자리 확인 코드를 브라우저에 입력한 뒤 **이 Mac 연결**을 누르세요.
+4. 원하는 공유 권한을 선택하세요. Windows 로그인 후 자동으로 접속을 대기하려면 마지막 자동 연결 질문에 **예**를 선택하세요. 트레이에서 **입력 진단**, **로그인 시 자동 연결 해제**, **공유 중지 및 종료**를 사용할 수 있습니다.
+
+ZIP에는 설치용 EXE도 포함됩니다. 위 방법으로 실행한 경우 별도 설치가 필요 없습니다. 설치 파일은 Linux에서 Windows x64 대상으로 교차 빌드했으며 서명과 실제 Windows 구동 검증은 마치지 않았습니다. 보안 차단을 해제하지 마세요.
+
+- [Windows·macOS·웹 전체 소스와 빌드 스크립트](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Complete-win3.zip)
+- [선택 도구 · 큰 ZIP을 24MiB씩 나누는 오프라인 HTML](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Split.zip) — 압축을 푼 뒤 HTML을 열어 사용합니다. 파일을 외부로 전송하지 않습니다.
+
+---
+
+## 이전 버전 1.4.4-win.2
 
 Windows 10/11 x64용 비공식 시험판입니다. 원작은 [fivebellhyun / MacLink](https://github.com/fivebellhyun/MacLink)이며 비상업적 이용만 허용됩니다.
 
