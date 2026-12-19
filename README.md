@@ -14,3 +14,10 @@ GitHub에 로그인한 뒤 위 링크를 사용하세요. 직접 다운로드가
 설치 파일은 Linux에서 교차 빌드했으며 서명되지 않았습니다. Windows 실기 검증 전입니다. 시스템에서 차단되면 보안 기능을 끄지 마세요. 소스 실행판에는 별도 README가 있습니다.
 
 [설치 및 제거 방법](INSTALL.ko.md) · [변경 사항](docs/ANALYSIS.ko.md) · [테스트 보고서](docs/TESTS.ko.md) · [라이선스](LICENSE.md)
+
+## 전체 소스와 별도 빌드
+
+- [Windows·macOS·웹 전체 소스, 설치 EXE, 빌드 스크립트](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Complete-win2.zip)
+- [로컬에서 빌드한 웹 결과물](https://github.com/jackzzang32/maclink-window/raw/refs/heads/downloads-win2/MacLink-Web-build.zip)
+
+Windows 사용자는 상단의 Windows 패키지 하나만 받으면 됩니다. 웹 빌드는 운영 서버에 배포하지 않았습니다.
